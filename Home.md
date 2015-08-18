@@ -1,3 +1,3 @@
 light map 
 
-a lightweight minimal TMS viewer
+a lightweight minimal TMS viewer (to be updated)
